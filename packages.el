@@ -59,7 +59,7 @@
 (package! yuck-mode)
 
 ;; ai
-(package! ellama)
+;; (package! ellama)
 ;; (package! copilot
 ;;   :recipe (:host github
 ;;            :repo "copilot-emacs/copilot.el"
