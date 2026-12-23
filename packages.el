@@ -47,6 +47,7 @@
 (package! magit-delta)
 (package! magit-todos)
 (package! pr-review)
+(package! rainbow-mode)
 
 ;; dev - lsp
 (package! crontab-mode)
